@@ -12,7 +12,7 @@ export const subcategoryApi = baseApi.injectEndpoints({
       }),
       transformResponse: (response, meta) => {
         return {
-          subcategories: response.data,
+          subcategories: response?.data,
           meta,
         };
       },
