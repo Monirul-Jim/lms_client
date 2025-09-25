@@ -100,7 +100,7 @@ const BasicQuizPage = () => {
           <div>
             <h2 className="text-2xl font-bold pb-5"> Congratulation!!! Your Results </h2>
             <ul className="pb-10 text-start px-10 ">
-              {quizData.map((question, index) => (
+              {quizData?.map((question, index) => (
                 <li key={index} className="py-2 ">
                   {index +1} . {' '}
                   {question.question} 

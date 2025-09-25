@@ -257,9 +257,9 @@ const AddBooks = () => {
                             />
                         </div>
                     )}
-                    {repetitionData.map((repetition, repetitionIndex) => (
+                    {repetitionData?.map((repetition, repetitionIndex) => (
                         <div key={repetitionIndex}>
-                            {fields.map((field, index) => (
+                            {fields?.map((field, index) => (
                                 <div key={index} className="mb-4">
                                     <div className="mb-4">
                                         <label className="block text-sm font-bold mb-2">Category</label>

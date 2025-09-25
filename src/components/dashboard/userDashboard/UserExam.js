@@ -49,7 +49,7 @@ const UserExam = ({ exam_id }) => {
         </p>
         {/* inside the question form */}
         <div>
-          {["a", "b", "c", "d"].map((option) => (
+          {["a", "b", "c", "d"]?.map((option) => (
             <div key={option} className="mb-2">
               <label className="flex items-center">
                 <input

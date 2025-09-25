@@ -16,6 +16,7 @@ import { FaCheck } from "react-icons/fa6";
 const CategoryBooks = () => {
   const { data, isError, isLoading } = useGetAllCategoriesQuery();
   const categoriesData = data?.categories;
+  
 
   const breakpoints = {
     480: {

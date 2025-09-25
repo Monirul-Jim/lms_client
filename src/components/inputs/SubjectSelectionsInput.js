@@ -15,7 +15,7 @@ console.log(data)
       <label className="block text-sm font-bold mb-2">Subjects:</label>
       {!isLoading &&
         !isError &&
-        fields.map((field, index) => (
+        fields?.map((field, index) => (
           <div key={field.id} className="mb-2">
             <select
               {...field}

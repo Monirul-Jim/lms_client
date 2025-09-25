@@ -130,7 +130,7 @@ const MobileNavbar = () => {
                           (subCategory) =>
                             subCategory?.category_id?._id === category._id
                         )
-                        .map((subCategory) => (
+                        ?.map((subCategory) => (
                           <li
                             key={subCategory?._id}
                             className="group relative"

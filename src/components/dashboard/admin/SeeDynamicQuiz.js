@@ -13,7 +13,7 @@ const SeeDynamicQuiz = ({ setOpenModal, filteredQuestions, examTitle }) => {
                 </tr>
             </thead>
 
-            {specificQuiz.map((filteredQuiz, index) => (
+            {specificQuiz?.map((filteredQuiz, index) => (
                 <tr key={index}>
 
                     <td className="py-2 px-4 border-b">

@@ -316,7 +316,7 @@ const AddQuiz = () => {
             >
               Add Options
             </label>
-            {newQuestion.options.map((option, index) => (
+            {newQuestion?.options?.map((option, index) => (
               <div key={index} className="mb-4">
                 <label
                   htmlFor={`option${index}`}
@@ -407,7 +407,7 @@ const AddQuiz = () => {
               <option value="" disabled>
                 Select Correct Answer
               </option>
-              {newQuestion.options.map((option, index) => (
+              {newQuestion?.options?.map((option, index) => (
                 <option key={index} value={String.fromCharCode(97 + index)}>
                   Option {String.fromCharCode(65 + index)}
                 </option>

@@ -86,7 +86,7 @@ const AdminAllUsers = () => {
               </tr>
             </thead>
             <tbody>
-              {users.map((user, index) => (
+              {users?.map((user, index) => (
                 <UsersDetails key={user?.id} index={index} user={user} />
               ))}
             </tbody>

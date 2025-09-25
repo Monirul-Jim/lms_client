@@ -10,7 +10,7 @@ function SubCategorySelectionsInput({ control, register }) {
   return (
     <div className="border p-4 shadow-lg">
       <label className="block text-sm font-bold mb-2">Sub Categories:</label>
-      {fields.map((field, index) => (
+      {fields?.map((field, index) => (
         <SubCategorySelectionsInputHelper
           key={field.id}
           control={control}

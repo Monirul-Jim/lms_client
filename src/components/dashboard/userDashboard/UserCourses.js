@@ -6,6 +6,7 @@ import Link from "next/link";
 
 ///subscription-histories//my-subscription-histories
 // /courses-playlists/course/:course_id
+
 const UserCourses = () => {
   const { data, isLoading, isError } =
     useGetMyCourseSubscriptionsHistoryQuery();

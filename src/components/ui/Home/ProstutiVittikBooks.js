@@ -18,7 +18,6 @@ const ProstutiVittikBooks = () => {
     isError,
     isLoading,
   } = useGetAllUniqueSubcategoriesQuery();
-
   const breakpoints = {
     480: {
       slidesPerView: 1,

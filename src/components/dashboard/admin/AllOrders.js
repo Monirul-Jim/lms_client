@@ -87,7 +87,7 @@ useEffect(() => {
       </div>
     );
   } else if (!isError && filteredOrders.length > 0) {
-    content = filteredOrders.map((item) => <AllOrdersDetials key={item?.id} item={item} />);
+    content = filteredOrders?.map((item) => <AllOrdersDetials key={item?.id} item={item} />);
   }
 
 

@@ -84,7 +84,7 @@ const Books = ({ books }) => {
         {content}
       </Swiper>
 
-      {openPDFModals.map((isOpen, index) => (
+      {openPDFModals?.map((isOpen, index) => (
         <PDFViewerModal
           key={index}
           isOpen={isOpen}

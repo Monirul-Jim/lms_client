@@ -19,7 +19,7 @@ const RoutinesShow = () => {
         new Set(
             coursesData
                 ?.filter((course) => course.sub_category_id)
-                .map((course) => course.sub_category_id.title)
+                ?.map((course) => course.sub_category_id.title)
         )
     );
 

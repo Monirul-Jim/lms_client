@@ -42,7 +42,7 @@ const MyExamPages = () => {
     // content = paymentsData?.map((item) => (<SinglePaymentDetails key={item?.id} item={item} />
 
     // ));
-    content = paymentsData.map((item) => {
+    content = paymentsData?.map((item) => {
       if (item?.exam_id?.is_active) {
         return <SinglePaymentDetails key={item?.id} item={item} />;
       } else {

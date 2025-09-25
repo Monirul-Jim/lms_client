@@ -51,7 +51,7 @@ const HeaderTest = () => {
                             (subCategory) =>
                               subCategory?.category_id?._id === category.id
                           )
-                          .map((subCategory) => (
+                          ?.map((subCategory) => (
                             <li
                               key={subCategory?.id}
                               className="group relative"

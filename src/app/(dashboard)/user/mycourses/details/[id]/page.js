@@ -48,7 +48,7 @@ const Play = () => {
               `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${playlistID}&key=${apiKey}&maxResults=${maxVideosToShow}`
             );
 
-            const playlistVideos = response.data.items.map((item) => ({
+            const playlistVideos = response?.data?.items.map((item) => ({
               title: item.snippet.title,
               videoId: item.snippet.resourceId.videoId,
             }));

@@ -161,7 +161,7 @@ const SinglePaymentDetails = ({ item }) => {
             } */}
             {
               questionData ? (
-                questionData.map((item, index) => (
+                questionData?.map((item, index) => (
                   <UserSeeBroadQuestion
                     key={item?.id}
                     item={item}
